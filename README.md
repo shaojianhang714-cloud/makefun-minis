@@ -1,10 +1,10 @@
-# The End Is Nigh: Funniest Doomsday Prediction
+# One Line Only: The Late-for-Work Excuse Contest
 
-- 比赛：The End Is Nigh: Funniest Doomsday Prediction
-- 奖金：$2 (1st $0.73 / 2nd $0.50 / 3rd $0.35 / 4th $0.25 / 5th $0.17, 5 places)
-- 截止：2026-12-07 14:00 UTC / 22:00 CST
-- 链接：https://make.fun/bounty/the-end-is-nigh-funniest-doomsday-prediction
-- 参赛文本（156 字符，单行，≤180）：The apocalypse was cancelled: the asteroid read the terms and conditions, saw the subscription auto-renew, and decided humanity was already punished enough.
+- 比赛：One Line Only: The Late-for-Work Excuse Contest
+- 奖金：$2, 5 places
+- 截止：2026-12-07 14:45 UTC / 22:45 CST
+- 链接：https://make.fun/
+- 参赛文本（127 字符，单行，≤180）：My alarm didn't fail - it unionised with my bed, negotiated a later start, and I was merely honouring the collective agreement.
 
 ## 提交方式（未提交、未注册、未付费，仅本地准备）
 
